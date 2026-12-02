@@ -6,12 +6,12 @@ Projeto, desenvolvo e mantenho sites e sistemas para empresas, de ponta a ponta:
 
 ### 🛠️ Tecnologias
 
-- **Linguagens:** JavaScript · TypeScript · Python · SQL · HTML5 · CSS3 · C#
-- **Front-end:** React · Next.js · Astro · Tailwind CSS · Vite · Three.js · GSAP · Motion
-- **Back-end e dados:** Node.js · Supabase (PostgreSQL) · Firebase · SQLite · Netlify Functions · APIs REST · Zod
-- **Integrações:** Mercado Pago (PIX) · WhatsApp · EmailJS
-- **Testes e deploy:** Vitest · Playwright · Git · GitHub · Netlify · Vercel
-- **IA:** Claude · Claude Code · desenvolvimento assistido por IA · automação com agentes
+**Linguagens:** JavaScript · TypeScript · Python · SQL · HTML5 · CSS3 · C#
+**Front-end:** React · Next.js · Astro · Tailwind CSS · Vite · Three.js · GSAP · Motion
+**Back-end e dados:** Node.js · Supabase (PostgreSQL) · Firebase · SQLite · Netlify Functions · APIs REST · Zod
+**Integrações:** Mercado Pago (PIX) · WhatsApp · EmailJS
+**Testes e deploy:** Vitest · Playwright · Git · GitHub · Netlify · Vercel
+**IA:** Claude · Claude Code · desenvolvimento assistido por IA · automação com agentes
 
 ### 🟢 Em produção
 
@@ -31,4 +31,4 @@ Projeto, desenvolvo e mantenho sites e sistemas para empresas, de ponta a ponta:
 
 ### 📫 Contato
 
-[LinkedIn](https://www.linkedin.com/in/murilo-dalaqua-5155a7310/) · [zyrek.com.br](https://zyrek.com.br)
+[LinkedIn](https://www.linkedin.com/in/murilo-dalaqua-5155a7310/) · [zyrek.com.br](https://zyrek.com.br) · dalaquamurilo804@gmail.com
